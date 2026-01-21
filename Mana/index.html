@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="Smr_hk">
+    <meta name="theme-color" content="#778482">
+
+    <title>Mana Akbarzadegan</title>
+
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.min.css">
+
+    <style>
+        .testimonial-card {
+            background-color: #fff;
+            border-radius: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+            height: 100%;
+            padding: 20px;
+            color: #333;
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 12px;
+        }
+
+        .testimonial-content {
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .testimonial-name {
+            font-family: "notoE";
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .testimonial-text {
+            font-size: 16px;
+            line-height: 1.5;
+            font-family: "noto";
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- content goes here -->
+
+</body>
+</html>
+
+
+    <script src="./javascript/gsap.js"></script>
+</head>
+
+<body class="home-page">
+
+    <header>
+        <nav class="navbar navbar-expand-lg p-0">
+            <div class="container">
+                <div class="navbar-brand d-flex flex-column">
+                    <a href="./index.html" class="navbar-brand-link">
+                        Mana Akbarzadegan
+                    </a>
+                    <p class="navbar-brand-sub">
+                        Product Designer
+                    </p>
+                </div>
+
+                <button class="navbar-btn-mobile align-items-center justify-content-center" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <path d="M6.66675 10H33.3334M6.66675 20H33.3334M6.66675 30H33.3334" stroke="white"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav d-flex justify-content-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.instagram.com/mana.akbarzadegan/" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path
+                                        d="M7.88068 2C4.6527 2 2 4.64915 2 7.88068V16.1193C2 19.3473 4.64915 22 7.88068 22H16.1193C19.3473 22 22 19.3509 22 16.1193V7.88068C22 4.6527 19.3509 2 16.1193 2H7.88068ZM7.88068 3.81818H16.1193C18.3672 3.81818 20.1818 5.63281 20.1818 7.88068V16.1193C20.1818 18.3672 18.3672 20.1818 16.1193 20.1818H7.88068C5.63281 20.1818 3.81818 18.3672 3.81818 16.1193V7.88068C3.81818 5.63281 5.63281 3.81818 7.88068 3.81818ZM17.3693 5.80682C16.9112 5.80682 16.5455 6.17259 16.5455 6.63068C16.5455 7.08878 16.9112 7.45455 17.3693 7.45455C17.8274 7.45455 18.1932 7.08878 18.1932 6.63068C18.1932 6.17259 17.8274 5.80682 17.3693 5.80682ZM12 6.54545C8.99929 6.54545 6.54545 8.99929 6.54545 12C6.54545 15.0007 8.99929 17.4545 12 17.4545C15.0007 17.4545 17.4545 15.0007 17.4545 12C17.4545 8.99929 15.0007 6.54545 12 6.54545ZM12 8.36364C14.0206 8.36364 15.6364 9.9794 15.6364 12C15.6364 14.0206 14.0206 15.6364 12 15.6364C9.9794 15.6364 8.36364 14.0206 8.36364 12C8.36364 9.9794 9.9794 8.36364 12 8.36364Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://dribbble.com/Manaakzz" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path
+                                        d="M12 2C6.48568 2 2 6.48568 2 12C2 17.5143 6.48568 22 12 22C17.5143 22 22 17.5143 22 12C22 6.48568 17.5143 2 12 2ZM12 3.66667C14.1126 3.66667 16.0267 4.46094 17.4948 5.75C17.3385 5.9681 17.127 6.23177 16.7917 6.55729C16.0788 7.2474 14.9395 8.07747 13.1979 8.71875C12.0195 6.54102 10.8639 4.90365 10.099 3.875C10.7077 3.73503 11.3457 3.66667 12 3.66667ZM8.45833 4.44792C9.14193 5.3431 10.3594 7.00325 11.5833 9.21354C8.19466 10.112 5.08594 10.2259 3.84896 10.2292C4.40234 7.6543 6.13411 5.53516 8.45833 4.44792ZM18.6406 6.97396C19.6562 8.31836 20.2878 9.98177 20.3333 11.7917C19.5911 11.6257 18.4974 11.4629 17.0781 11.4531C16.3392 11.4499 15.5026 11.502 14.6042 11.6094C14.3958 11.1341 14.1712 10.6751 13.9531 10.2292C15.8216 9.51302 17.0944 8.56901 17.9375 7.75521C18.224 7.47526 18.4486 7.2181 18.6406 6.97396ZM12.3385 10.724C12.5306 11.1113 12.7259 11.5085 12.9115 11.9219C9.35026 12.9082 6.79167 15.929 5.69792 17.4427C4.43815 15.9844 3.66667 14.0833 3.66667 12C3.66667 11.9642 3.66667 11.9316 3.66667 11.8958C4.79297 11.9089 8.3737 11.8307 12.3385 10.724ZM17.0781 13.0938C18.5658 13.0938 19.5944 13.3021 20.2031 13.4583C19.8158 15.6784 18.5625 17.5827 16.7917 18.8229C16.4596 16.8307 15.9128 14.9362 15.2552 13.1979C15.9128 13.1328 16.5345 13.0938 17.0781 13.0938ZM13.5625 13.4844C14.3112 15.3854 14.9395 17.472 15.2552 19.6823C14.2591 20.1022 13.1523 20.3333 12 20.3333C10.0892 20.3333 8.32487 19.6921 6.92188 18.6146C7.77799 17.4427 10.2943 14.3242 13.5625 13.4844Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.behance.net/itsmanaakzz?locale=de_DE" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path
+                                        d="M0.75 5.0625V18.9375H7.45312C8.07422 18.9375 12.3516 18.8115 12.3516 14.9062C12.3516 12.4658 10.6729 11.6367 9.82031 11.3906C10.4473 11.0947 11.6953 10.3916 11.6953 8.50781C11.6953 7.45898 11.5459 5.0625 7.26562 5.0625H0.75ZM16.0312 6.35156V7.61719H21.2109V6.35156H16.0312ZM3.79688 7.42969H6.65625C6.92578 7.42969 8.74219 7.28613 8.74219 9.02344C8.74219 10.5088 7.42969 10.6641 6.89062 10.6641H3.79688V7.42969ZM18.75 8.76562C14.833 8.76562 14.0156 12.167 14.0156 13.6406C14.0156 18.0146 17.6016 18.5156 18.75 18.5156C21.8467 18.5156 22.7256 16.5117 23.0859 15.3984H20.8359C20.748 15.6855 20.0918 16.6172 18.8438 16.6172C16.752 16.6172 16.5703 14.9824 16.5703 14.25H23.2266C23.3613 11.7188 22.2539 8.76562 18.75 8.76562ZM18.6797 10.6641C19.3037 10.6641 19.8076 10.8457 20.1094 11.1797C20.4111 11.5166 20.6338 12.0088 20.6953 12.6562H16.5703C16.582 12.4775 16.623 12.2725 16.6875 12.0469C16.752 11.8154 16.8516 11.5957 17.0156 11.3906C17.1797 11.1885 17.4082 11.0127 17.6719 10.875C17.9414 10.7344 18.2754 10.6641 18.6797 10.6641ZM3.79688 12.75H7.10156C7.75781 12.75 9.30469 12.8525 9.30469 14.7422C9.30469 16.5732 7.35645 16.5703 7.05469 16.5703H3.79688V12.75Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="https://www.linkedin.com/in/mana-akbarzadegan-a1b965176/"
+                                target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path
+                                        d="M19.2002 3.20001H4.8002C3.9162 3.20001 3.2002 3.91601 3.2002 4.80001V19.2C3.2002 20.084 3.9162 20.8 4.8002 20.8H19.2002C20.0842 20.8 20.8002 20.084 20.8002 19.2V4.80001C20.8002 3.91601 20.0842 3.20001 19.2002 3.20001ZM8.7634 17.6H6.4034V10.0064H8.7634V17.6ZM7.5594 8.92081C6.7986 8.92081 6.1834 8.30401 6.1834 7.54481C6.1834 6.78561 6.7994 6.16961 7.5594 6.16961C8.3178 6.16961 8.9346 6.78641 8.9346 7.54481C8.9346 8.30401 8.3178 8.92081 7.5594 8.92081ZM17.6034 17.6H15.245V13.9072C15.245 13.0264 15.229 11.8936 14.0186 11.8936C12.7906 11.8936 12.6018 12.8528 12.6018 13.8432V17.6H10.2434V10.0064H12.5074V11.044H12.5394C12.8546 10.4472 13.6242 9.81761 14.7722 9.81761C17.1618 9.81761 17.6034 11.3904 17.6034 13.4352V17.6Z"
+                                        fill="white" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+
+
+                    <div class="nav-list-menu">
+                        <a href="./index.html">
+                            Home
+                        </a>
+                        <a href="#portfolio">
+                            Portfolio
+                        </a>
+                        <a href="#contact">
+                            Contact
+                        </a>
+                        <a href="#about">
+                            About Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="px-1 px-lg-0">
+        <section class="intro-section" id="portfolio">
+            <div class="container">
+                <div class="row align-items-end">
+                    <div class="col-lg-6 col-xl-6 col-xxl-5">
+                        <div class="info-img-box">
+                            <img src="./images/person.png" class="info-img" alt="">
+
+                            <p class="box-text box-text01">
+                                User research and Testing
+                            </p>
+                            <p class="box-text box-text02">
+                                User-Centric Design Thinking
+                            </p>
+                            <p class="box-text box-text03">
+                                Adaptability and Problem-solving
+                            </p>
+                            <p class="box-text box-text04">
+                                Prototyping and Wireframing
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-xl-6 col-xxl-7">
+                        <div class="info-txt-container">
+                            <div class="info-txt-box">
+                                <span class="d-block mtitle">
+                                    WELCOME!
+                                </span>
+                                <p class="mtxt">
+                                    Design has been my world for as long as I can remember. I've studied it my whole
+                                    life, and it's more than just a job—I've been working in this field for over five
+                                    years.
+                                </p>
+                                <p class="mtxt">
+                                    What sets me apart is my curiosity to explore new areas and my willingness to take
+                                    risks in different design fields.
+                                </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<section class="articles-section" style="margin-bottom: 120px;">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-12 top-title">
+        <h4 class="main-title">Portfolio</h4>
+        <p class="main-txt m-0">I did some case studies there!</p>
+      </div>
+
+      <div class="col-lg-4 mb-3 mb-lg-0">
+        <a href="https://long-yards-276080.framer.app/"
+           target="_blank"
+           class="articles-box d-flex align-items-center justify-content-center left-box"
+           style="background-image:url('images/articles01.gif');background-size:cover;background-position:center;height:250px;width:100%;position:relative;">
+
+          <p class="w-100 m-0 text-center d-flex align-items-center justify-content-center gap-2"
+             style="position:relative;z-index:1;color:#fff;font-family:'notoE';font-size:35px;">
+            The SkyGlobal Web UI/UX Case Study
+          </p>
+
+        </a>
+      </div>
+
+      <div class="col-lg-4 mb-3 mb-lg-0">
+        <a href="https://voluntary-system-471919.framer.app/"
+           target="_blank"
+           class="articles-box d-flex align-items-center justify-content-center left-box"
+           style="background-image:url('images/articles02.gif');background-size:cover;background-position:center;height:250px;width:100%;position:relative;">
+
+          <p class="w-100 m-0 text-center d-flex align-items-center justify-content-center gap-2"
+             style="position:relative;z-index:1;color:#fff;font-family:'notoE';font-size:35px;">
+            Conversational UX for Academic Messaging – Chat App UI/UX
+          </p>
+
+        </a>
+      </div>
+
+      <div class="col-lg-4 mb-3 mb-lg-0">
+        <a href="https://gomate.framer.website/"
+           class="articles-box d-flex align-items-center justify-content-center left-box"
+           style="background-image:url('images/articles03.gif');background-size:cover;background-position:center;height:250px;width:100%;position:relative;">
+
+          <p class="w-100 m-0 text-center d-flex align-items-center justify-content-center"
+             style="position:relative;z-index:1;color:#fff;font-family:'notoE';font-size:35px;">
+            Product Design for Assisted Mobility
+          </p>
+
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="testimonials-section about-section pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 top-title">
+                <h4 class="main-title">
+                    Recommendations
+                </h4>
+                <p class="main-txt m-0">
+                    What people say about working with me
+                </p>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Testimonial Card 1 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="testimonial-card p-4 h-100">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="Zahra.jpg" alt="Zahra Behnambakhsh" class="testimonial-avatar me-3">
+                        <div>
+                            <h5 class="mb-0">Zahra Behnambakhsh</h5>
+                            <p class="text-muted mb-0 small">Senior Graphic Designer</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text mb-0">
+                        I highly recommend Mana, a talented and hardworking graphic designer and UI/UX specialist. Her creativity shines through in every project, and she consistently delivers high-quality designs.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Testimonial Card 2 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="testimonial-card p-4 h-100">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="Fira.jpg" alt="Firuza Aliyeva" class="testimonial-avatar me-3">
+                        <div>
+                            <h5 class="mb-0">Firuza Aliyeva</h5>
+                            <p class="text-muted mb-0 small">Product Designer / UI/UX Designer</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text mb-0">
+                        I had the pleasure of working with Mana on several UX/UI design projects, and she consistently impressed me with her creativity, problem-solving skills, and attention to detail.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Testimonial Card 3 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="testimonial-card p-4 h-100">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="Dani.jpg" alt="Omid Rahimi" class="testimonial-avatar me-3">
+                        <div>
+                            <h5 class="mb-0">Daniel Schröder</h5>
+                            <p class="text-muted mb-0 small">Wissenschaftliche Mitarbeiter</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text mb-0">
+                        I have already worked with Mana Akbarzadegan on several projects. Her commitment, reliability and accurate research make her a valuable asset to any team. Even under pressure, she always met deadlines and completed tasks to the utmost satisfaction.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Testimonial Card 4 -->
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="testimonial-card p-4 h-100">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="Harun.jpg" alt="Bhavna Sharma" class="testimonial-avatar me-3">
+                        <div>
+                            <h5 class="mb-0">Harun Ergin Gönen</h5>
+                            <p class="text-muted mb-0 small">React Nativr Developer</p>
+                        </div>
+                    </div>
+                    <p class="testimonial-text mb-0">
+                        I have had the pleasure of working closely with Mana for the past one and half years, during which time they served as the part-time UI/UX Designer on several projects for mobile and web applications we collaborated on.
+                    </p>
+                </div>
+            </div>
+        </div> <!-- end row -->
+    </div> <!-- end container -->
+</section>
+
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 top-title">
+                        <h4 class="main-title">
+                            More About me
+                        </h4>
+                        <p class="main-txt m-0">
+                            It’s me, Hi, I’m the designer it’s me!
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-me">
+                            <h5 class="d-flex align-items-center main-title mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none">
+                                    <path
+                                        d="M12 6.253V19.253M12 6.253C10.832 5.477 9.246 5 7.5 5C5.754 5 4.168 5.477 3 6.253V19.253C4.168 18.477 5.754 18 7.5 18C9.246 18 10.832 18.477 12 19.253M12 6.253C13.168 5.477 14.754 5 16.5 5C18.247 5 19.832 5.477 21 6.253V19.253C19.832 18.477 18.247 18 16.5 18C14.754 18 13.168 18.477 12 19.253"
+                                        stroke="white" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                Education
+                            </h5>
+
+                            <h6 class="title-item">
+                                Master’s degree, Interaction design
+                            </h6>
+                            <p class="line-txt mb-3">
+                                Hochschule magdeburg stendal (Magdeburg, Germany)
+                            </p>
+                            <h6 class="title-item">
+                                Master’s degree, Graphic design
+                            </h6>
+                            <p class="line-txt mb-3">
+                                Soore University (Tehran, Iran)
+                            </p>
+                            <h6 class="title-item">
+                                Bachelor’s degree, Graphic design
+                            </h6>
+                            <p class="line-txt mb-4">
+                                Shariaty Technical University (Tehran, Iran)
+                            </p>
+
+                            <h5 class="d-flex align-items-center main-title mb-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25"
+                                    fill="none">
+                                    <path
+                                        d="M8 12.5H8.01M12 12.5H12.01M16 12.5H16.01M21 12.5C21 16.918 16.97 20.5 12 20.5C10.5286 20.505 9.07479 20.1808 7.745 19.551L3 20.5L4.395 16.78C3.512 15.542 3 14.074 3 12.5C3 8.082 7.03 4.5 12 4.5C16.97 4.5 21 8.082 21 12.5Z"
+                                        stroke="white" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                Languages
+                            </h5>
+                            </h6>
+                            </p>
+                            <h6 class="title-item">
+                                German
+                            </h6>
+                            <p class="line-txt mb-3">
+                                Full professional proficiency
+                            </p>
+                            <h6 class="title-item">
+                                English
+                            </h6>
+                            <p class="line-txt m-0">
+                                Full professional proficiency
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-6" id="contact">
+                        <form action="mailto:mana.akbarzadegan@gmail.com" method="" class="contact-form">
+                            <h5 class="form-title">
+                                Contact Me
+                            </h5>
+                            <div class="mb-4">
+                                <input type="text" class="form-control cs-inp" id="inp1" placeholder="Name">
+                            </div>
+                            <div class="mb-4">
+                                <input type="email" class="form-control cs-inp" id="inp2" placeholder="Email">
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="form-control cs-textarea" id="inp3" rows="3"
+                                    placeholder="Message"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit"
+                                    class="btn cs-btn d-flex align-items-center justify-content-center w-100">
+                                    Send
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 d-none d-md-block">
+                    <p class="footer-txt text-center m-0">
+                        2026 - Mana Akbarzadegan's Portfolio. Germany © All rights reserved.
+                    </p>
+                </div>
+                <div class="col-12 d-md-none d-flex align-items-center justify-content-center social-media">
+                    <a href="https://www.instagram.com/mana.akbarzadegan/" target="_blank"
+                        class="d-flex align-items-center justify-content-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M7.88068 2C4.6527 2 2 4.64915 2 7.88068V16.1193C2 19.3473 4.64915 22 7.88068 22H16.1193C19.3473 22 22 19.3509 22 16.1193V7.88068C22 4.6527 19.3509 2 16.1193 2H7.88068ZM7.88068 3.81818H16.1193C18.3672 3.81818 20.1818 5.63281 20.1818 7.88068V16.1193C20.1818 18.3672 18.3672 20.1818 16.1193 20.1818H7.88068C5.63281 20.1818 3.81818 18.3672 3.81818 16.1193V7.88068C3.81818 5.63281 5.63281 3.81818 7.88068 3.81818ZM17.3693 5.80682C16.9112 5.80682 16.5455 6.17259 16.5455 6.63068C16.5455 7.08878 16.9112 7.45455 17.3693 7.45455C17.8274 7.45455 18.1932 7.08878 18.1932 6.63068C18.1932 6.17259 17.8274 5.80682 17.3693 5.80682ZM12 6.54545C8.99929 6.54545 6.54545 8.99929 6.54545 12C6.54545 15.0007 8.99929 17.4545 12 17.4545C15.0007 17.4545 17.4545 15.0007 17.4545 12C17.4545 8.99929 15.0007 6.54545 12 6.54545ZM12 8.36364C14.0206 8.36364 15.6364 9.9794 15.6364 12C15.6364 14.0206 14.0206 15.6364 12 15.6364C9.9794 15.6364 8.36364 14.0206 8.36364 12C8.36364 9.9794 9.9794 8.36364 12 8.36364Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                    <a href="https://dribbble.com/Manaakzz" target="_blank"
+                        class="d-flex align-items-center justify-content-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M12 2C6.48568 2 2 6.48568 2 12C2 17.5143 6.48568 22 12 22C17.5143 22 22 17.5143 22 12C22 6.48568 17.5143 2 12 2ZM12 3.66667C14.1126 3.66667 16.0267 4.46094 17.4948 5.75C17.3385 5.9681 17.127 6.23177 16.7917 6.55729C16.0788 7.2474 14.9395 8.07747 13.1979 8.71875C12.0195 6.54102 10.8639 4.90365 10.099 3.875C10.7077 3.73503 11.3457 3.66667 12 3.66667ZM8.45833 4.44792C9.14193 5.3431 10.3594 7.00325 11.5833 9.21354C8.19466 10.112 5.08594 10.2259 3.84896 10.2292C4.40234 7.6543 6.13411 5.53516 8.45833 4.44792ZM18.6406 6.97396C19.6562 8.31836 20.2878 9.98177 20.3333 11.7917C19.5911 11.6257 18.4974 11.4629 17.0781 11.4531C16.3392 11.4499 15.5026 11.502 14.6042 11.6094C14.3958 11.1341 14.1712 10.6751 13.9531 10.2292C15.8216 9.51302 17.0944 8.56901 17.9375 7.75521C18.224 7.47526 18.4486 7.2181 18.6406 6.97396ZM12.3385 10.724C12.5306 11.1113 12.7259 11.5085 12.9115 11.9219C9.35026 12.9082 6.79167 15.929 5.69792 17.4427C4.43815 15.9844 3.66667 14.0833 3.66667 12C3.66667 11.9642 3.66667 11.9316 3.66667 11.8958C4.79297 11.9089 8.3737 11.8307 12.3385 10.724ZM17.0781 13.0938C18.5658 13.0938 19.5944 13.3021 20.2031 13.4583C19.8158 15.6784 18.5625 17.5827 16.7917 18.8229C16.4596 16.8307 15.9128 14.9362 15.2552 13.1979C15.9128 13.1328 16.5345 13.0938 17.0781 13.0938ZM13.5625 13.4844C14.3112 15.3854 14.9395 17.472 15.2552 19.6823C14.2591 20.1022 13.1523 20.3333 12 20.3333C10.0892 20.3333 8.32487 19.6921 6.92188 18.6146C7.77799 17.4427 10.2943 14.3242 13.5625 13.4844Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                    <a href="https://www.behance.net/itsmanaakzz?locale=de_DE" target="_blank"
+                        class="d-flex align-items-center justify-content-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M0.75 5.0625V18.9375H7.45312C8.07422 18.9375 12.3516 18.8115 12.3516 14.9062C12.3516 12.4658 10.6729 11.6367 9.82031 11.3906C10.4473 11.0947 11.6953 10.3916 11.6953 8.50781C11.6953 7.45898 11.5459 5.0625 7.26562 5.0625H0.75ZM16.0312 6.35156V7.61719H21.2109V6.35156H16.0312ZM3.79688 7.42969H6.65625C6.92578 7.42969 8.74219 7.28613 8.74219 9.02344C8.74219 10.5088 7.42969 10.6641 6.89062 10.6641H3.79688V7.42969ZM18.75 8.76562C14.833 8.76562 14.0156 12.167 14.0156 13.6406C14.0156 18.0146 17.6016 18.5156 18.75 18.5156C21.8467 18.5156 22.7256 16.5117 23.0859 15.3984H20.8359C20.748 15.6855 20.0918 16.6172 18.8438 16.6172C16.752 16.6172 16.5703 14.9824 16.5703 14.25H23.2266C23.3613 11.7188 22.2539 8.76562 18.75 8.76562ZM18.6797 10.6641C19.3037 10.6641 19.8076 10.8457 20.1094 11.1797C20.4111 11.5166 20.6338 12.0088 20.6953 12.6562H16.5703C16.582 12.4775 16.623 12.2725 16.6875 12.0469C16.752 11.8154 16.8516 11.5957 17.0156 11.3906C17.1797 11.1885 17.4082 11.0127 17.6719 10.875C17.9414 10.7344 18.2754 10.6641 18.6797 10.6641ZM3.79688 12.75H7.10156C7.75781 12.75 9.30469 12.8525 9.30469 14.7422C9.30469 16.5732 7.35645 16.5703 7.05469 16.5703H3.79688V12.75Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mana-akbarzadegan-a1b965176/" target="_blank"
+                        class="d-flex align-items-center justify-content-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M19.2002 3.20001H4.8002C3.9162 3.20001 3.2002 3.91601 3.2002 4.80001V19.2C3.2002 20.084 3.9162 20.8 4.8002 20.8H19.2002C20.0842 20.8 20.8002 20.084 20.8002 19.2V4.80001C20.8002 3.91601 20.0842 3.20001 19.2002 3.20001ZM8.7634 17.6H6.4034V10.0064H8.7634V17.6ZM7.5594 8.92081C6.7986 8.92081 6.1834 8.30401 6.1834 7.54481C6.1834 6.78561 6.7994 6.16961 7.5594 6.16961C8.3178 6.16961 8.9346 6.78641 8.9346 7.54481C8.9346 8.30401 8.3178 8.92081 7.5594 8.92081ZM17.6034 17.6H15.245V13.9072C15.245 13.0264 15.229 11.8936 14.0186 11.8936C12.7906 11.8936 12.6018 12.8528 12.6018 13.8432V17.6H10.2434V10.0064H12.5074V11.044H12.5394C12.8546 10.4472 13.6242 9.81761 14.7722 9.81761C17.1618 9.81761 17.6034 11.3904 17.6034 13.4352V17.6Z"
+                                fill="white" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="offcanvas offcanvas-start cs-offcanvas" tabindex="-1" id="offcanvasExample"
+        aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title d-flex flex-column align-items-start" id="offcanvasExampleLabel">
+                Mana Akbarzadegan
+                <span>
+                    UI/UX & Graphic Designer
+                </span>
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between">
+            <div class="d-flex flex-column">
+                <a href="./index.html" class="d-flex align-items-center off-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short"
+                        viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8" />
+                    </svg>
+                    Home
+                </a>
+                <a href="#portfolio" class="d-flex align-items-center off-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short"
+                        viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8" />
+                    </svg>
+                    Portfolio
+                </a>
+                <a href="#contact" class="d-flex align-items-center off-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short"
+                        viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8" />
+                    </svg>
+                    Contact
+                </a>
+                <a href="#about" class="d-flex align-items-center off-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short"
+                        viewBox="0 0 16 16">
+                        <path fill-rule="evenodd"
+                            d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8" />
+                    </svg>
+                    About Me
+                </a>
+            </div>
+            <div class="social-media d-flex align-items-center justify-content-center">
+                <a href="https://www.instagram.com/mana.akbarzadegan/" target="_blank"
+                    class="d-flex align-items-center justify-content-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M7.88068 2C4.6527 2 2 4.64915 2 7.88068V16.1193C2 19.3473 4.64915 22 7.88068 22H16.1193C19.3473 22 22 19.3509 22 16.1193V7.88068C22 4.6527 19.3509 2 16.1193 2H7.88068ZM7.88068 3.81818H16.1193C18.3672 3.81818 20.1818 5.63281 20.1818 7.88068V16.1193C20.1818 18.3672 18.3672 20.1818 16.1193 20.1818H7.88068C5.63281 20.1818 3.81818 18.3672 3.81818 16.1193V7.88068C3.81818 5.63281 5.63281 3.81818 7.88068 3.81818ZM17.3693 5.80682C16.9112 5.80682 16.5455 6.17259 16.5455 6.63068C16.5455 7.08878 16.9112 7.45455 17.3693 7.45455C17.8274 7.45455 18.1932 7.08878 18.1932 6.63068C18.1932 6.17259 17.8274 5.80682 17.3693 5.80682ZM12 6.54545C8.99929 6.54545 6.54545 8.99929 6.54545 12C6.54545 15.0007 8.99929 17.4545 12 17.4545C15.0007 17.4545 17.4545 15.0007 17.4545 12C17.4545 8.99929 15.0007 6.54545 12 6.54545ZM12 8.36364C14.0206 8.36364 15.6364 9.9794 15.6364 12C15.6364 14.0206 14.0206 15.6364 12 15.6364C9.9794 15.6364 8.36364 14.0206 8.36364 12C8.36364 9.9794 9.9794 8.36364 12 8.36364Z"
+                            fill="#25293d" />
+                    </svg>
+                </a>
+                <a href="https://dribbble.com/Manaakzz" target="_blank"
+                    class="d-flex align-items-center justify-content-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M12 2C6.48568 2 2 6.48568 2 12C2 17.5143 6.48568 22 12 22C17.5143 22 22 17.5143 22 12C22 6.48568 17.5143 2 12 2ZM12 3.66667C14.1126 3.66667 16.0267 4.46094 17.4948 5.75C17.3385 5.9681 17.127 6.23177 16.7917 6.55729C16.0788 7.2474 14.9395 8.07747 13.1979 8.71875C12.0195 6.54102 10.8639 4.90365 10.099 3.875C10.7077 3.73503 11.3457 3.66667 12 3.66667ZM8.45833 4.44792C9.14193 5.3431 10.3594 7.00325 11.5833 9.21354C8.19466 10.112 5.08594 10.2259 3.84896 10.2292C4.40234 7.6543 6.13411 5.53516 8.45833 4.44792ZM18.6406 6.97396C19.6562 8.31836 20.2878 9.98177 20.3333 11.7917C19.5911 11.6257 18.4974 11.4629 17.0781 11.4531C16.3392 11.4499 15.5026 11.502 14.6042 11.6094C14.3958 11.1341 14.1712 10.6751 13.9531 10.2292C15.8216 9.51302 17.0944 8.56901 17.9375 7.75521C18.224 7.47526 18.4486 7.2181 18.6406 6.97396ZM12.3385 10.724C12.5306 11.1113 12.7259 11.5085 12.9115 11.9219C9.35026 12.9082 6.79167 15.929 5.69792 17.4427C4.43815 15.9844 3.66667 14.0833 3.66667 12C3.66667 11.9642 3.66667 11.9316 3.66667 11.8958C4.79297 11.9089 8.3737 11.8307 12.3385 10.724ZM17.0781 13.0938C18.5658 13.0938 19.5944 13.3021 20.2031 13.4583C19.8158 15.6784 18.5625 17.5827 16.7917 18.8229C16.4596 16.8307 15.9128 14.9362 15.2552 13.1979C15.9128 13.1328 16.5345 13.0938 17.0781 13.0938ZM13.5625 13.4844C14.3112 15.3854 14.9395 17.472 15.2552 19.6823C14.2591 20.1022 13.1523 20.3333 12 20.3333C10.0892 20.3333 8.32487 19.6921 6.92188 18.6146C7.77799 17.4427 10.2943 14.3242 13.5625 13.4844Z"
+                            fill="#25293d" />
+                    </svg>
+                </a>
+                <a href="https://www.behance.net/itsmanaakzz?locale=de_DE" target="_blank"
+                    class="d-flex align-items-center justify-content-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M0.75 5.0625V18.9375H7.45312C8.07422 18.9375 12.3516 18.8115 12.3516 14.9062C12.3516 12.4658 10.6729 11.6367 9.82031 11.3906C10.4473 11.0947 11.6953 10.3916 11.6953 8.50781C11.6953 7.45898 11.5459 5.0625 7.26562 5.0625H0.75ZM16.0312 6.35156V7.61719H21.2109V6.35156H16.0312ZM3.79688 7.42969H6.65625C6.92578 7.42969 8.74219 7.28613 8.74219 9.02344C8.74219 10.5088 7.42969 10.6641 6.89062 10.6641H3.79688V7.42969ZM18.75 8.76562C14.833 8.76562 14.0156 12.167 14.0156 13.6406C14.0156 18.0146 17.6016 18.5156 18.75 18.5156C21.8467 18.5156 22.7256 16.5117 23.0859 15.3984H20.8359C20.748 15.6855 20.0918 16.6172 18.8438 16.6172C16.752 16.6172 16.5703 14.9824 16.5703 14.25H23.2266C23.3613 11.7188 22.2539 8.76562 18.75 8.76562ZM18.6797 10.6641C19.3037 10.6641 19.8076 10.8457 20.1094 11.1797C20.4111 11.5166 20.6338 12.0088 20.6953 12.6562H16.5703C16.582 12.4775 16.623 12.2725 16.6875 12.0469C16.752 11.8154 16.8516 11.5957 17.0156 11.3906C17.1797 11.1885 17.4082 11.0127 17.6719 10.875C17.9414 10.7344 18.2754 10.6641 18.6797 10.6641ZM3.79688 12.75H7.10156C7.75781 12.75 9.30469 12.8525 9.30469 14.7422C9.30469 16.5732 7.35645 16.5703 7.05469 16.5703H3.79688V12.75Z"
+                            fill="#25293d" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/mana-akbarzadegan-a1b965176/" target="_blank"
+                    class="d-flex align-items-center justify-content-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M19.2002 3.20001H4.8002C3.9162 3.20001 3.2002 3.91601 3.2002 4.80001V19.2C3.2002 20.084 3.9162 20.8 4.8002 20.8H19.2002C20.0842 20.8 20.8002 20.084 20.8002 19.2V4.80001C20.8002 3.91601 20.0842 3.20001 19.2002 3.20001ZM8.7634 17.6H6.4034V10.0064H8.7634V17.6ZM7.5594 8.92081C6.7986 8.92081 6.1834 8.30401 6.1834 7.54481C6.1834 6.78561 6.7994 6.16961 7.5594 6.16961C8.3178 6.16961 8.9346 6.78641 8.9346 7.54481C8.9346 8.30401 8.3178 8.92081 7.5594 8.92081ZM17.6034 17.6H15.245V13.9072C15.245 13.0264 15.229 11.8936 14.0186 11.8936C12.7906 11.8936 12.6018 12.8528 12.6018 13.8432V17.6H10.2434V10.0064H12.5074V11.044H12.5394C12.8546 10.4472 13.6242 9.81761 14.7722 9.81761C17.1618 9.81761 17.6034 11.3904 17.6034 13.4352V17.6Z"
+                            fill="#25293d" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="./javascript/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="./javascript/jquery.min.js"></script>
+    <script src="./javascript/javascript.js"></script>
+
+    <script>
+        /*
+        const images = [
+            {
+                path: "./images/blogs/blog2.png",
+                speed: 0.03,
+                title: "Universitätsklinikum Magdeburg",
+                sub: "(Health-Focused Game App for Kids)",
+                link: "./pages/Uniklinik.html"
+            },
+            {
+                path: "./images/blogs/blog3.png",
+                speed: 0.08,
+                title: "GoMate",
+                sub: "",
+                link: "./pages/GoMate.html"
+            },
+            {
+                path: "./images/blogs/blog4.png",
+                speed: 0.065,
+                title: "Koochin",
+                sub: "(Children's Educational Board Game)",
+                link: "./pages/Koochin.html"
+            },
+            {
+                path: "./images/blogs/blog5.jpg",
+                speed: 0.03,
+                title: "UniNow",
+                sub: "(EdTech SaaS)",
+                link: "./pages/UniNow.html"
+            },
+            {
+                path: "./images/blogs/blog6.jpg",
+                speed: 0.08,
+                title: "Flüssige Einheit",
+                sub: "",
+                link: "./pages/Rowing.html"
+            },
+            {
+                path: "./images/blogs/blog7.jpg",
+                speed: 0.03,
+                title: "Paneer Atelier",
+                sub: "(Education & Training Business)",
+                link: "./pages/PaneerAtelier.html"
+            },
+        ];
+
+        const gallery = document.querySelector("#h-img");
+        const hero = document.querySelector(".blogs-section");
+
+        images.forEach((item) => {
+            const wrapper = document.createElement("a");
+            wrapper.className = "gallery-item";
+            wrapper.href = item.link;
+
+            wrapper.innerHTML = `
+    <img src="${item.path}" />
+    <div class="content">
+      <h4>${item.title} <span>${item.sub} <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+<path d="M9 5.5L16 12.5L9 19.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg> </span> </h4>
+    </div>
+  `;
+
+            gallery.appendChild(wrapper);
+        });     
+
+        hero.addEventListener("mousemove", (e) => {
+            gallery.querySelectorAll(".gallery-item").forEach((image, index) => {
+                const x = (e.clientX - window.innerWidth / 2) * images[index].speed;
+                const y = (e.clientY - window.innerHeight / 2) * images[index].speed;
+
+                gsap.to(image, { x, y, duration: 0.75 });
+            });
+        });
+        */
+    </script>
+</body>
+
+</html>
